@@ -25,8 +25,4 @@ open DerivedData/Build/Products/Debug/EdgeNote.app
 
 ## 配置语音
 
-在豆包语音控制台为已开通的流式语音识别服务申请 API Key。打开「EdgeNote → 设置… → 语音」，点「添加配置」填写名称、API Key 和 Resource ID，也可点已有配置的名称修改。用「设为使用」切换录音所用的配置，每次只启用一套。原先的语音设置会显示为「火山语音」。默认 Resource ID 为 `volc.seedasr.sauc.duration`。首次录音需要允许麦克风访问。
-
-密钥保存在 EdgeNote 的 macOS 钥匙串条目。麦克风音频通过 WebSocket 发送给火山语音进行实时识别，本机笔记存放在 `~/Library/Application Support/EdgeNote/Notes.json`。
-
-[豆包语音 API Key 管理](https://console.volcengine.com/speech/new/setting/apikeys?projectName=default) · [火山流式语音识别文档](https://www.volcengine.com/docs/6561/1354869?lang=zh)
+目前支持火山引擎豆包语音的流式语音识别。
