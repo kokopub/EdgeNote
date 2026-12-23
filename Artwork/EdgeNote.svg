@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="title">
+  <title id="title">EdgeNote — a note with a sidebar handle</title>
+  <defs>
+    <linearGradient id="tile" x1="62" y1="48" x2="421" y2="466" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#5948BC"/>
+      <stop offset="1" stop-color="#302367"/>
+    </linearGradient>
+    <linearGradient id="page" x1="205" y1="130" x2="332" y2="391" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFAFF"/>
+      <stop offset="1" stop-color="#ECE5FA"/>
+    </linearGradient>
+  </defs>
+  <rect x="38" y="38" width="436" height="436" rx="104" fill="url(#tile)"/>
+  <rect x="137" y="128" width="244" height="259" rx="41" fill="#201644" opacity=".32"/>
+  <rect x="137" y="116" width="244" height="254" rx="41" fill="url(#page)"/>
+  <path d="M178 116a41 41 0 0 0-41 41v172a41 41 0 0 0 41 41h22V116z" fill="#D5C9F4"/>
+  <path d="M140 199h-21c-12 0-22 10-22 22v48c0 12 10 22 22 22h21z" fill="#A98DF3"/>
+  <rect x="115" y="225" width="9" height="40" rx="4.5" fill="#38276C"/>
+  <path d="M230 183h102M230 240h77" fill="none" stroke="#51418E" stroke-linecap="round" stroke-width="20"/>
+  <path d="M248 296h66" fill="none" stroke="#7562A9" stroke-linecap="round" stroke-width="20"/>
+</svg>
