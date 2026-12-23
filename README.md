@@ -10,9 +10,13 @@ EdgeNote 是 macOS 的贴边笔记工具。点击屏幕边缘把手、菜单栏�
 - 卡片内和大编辑窗口底部都可以开始或结束语音输入。转写会在正文光标处实时显示，结束后自动保存，取消会撤掉本次转写。录音最多持续 60 秒。关闭正在编辑的卡片或大窗口、收起侧栏里的卡片时，会立即结束对应录音并保存已收到的文字。
 - 在顶部菜单的「EdgeNote → 设置…」按「侧栏」「快捷键」「语音」分项配置。「侧栏」分项可选择主显示器或跟随鼠标、开启悬停展开，并设置主题色和高度。通过「笔记 → 将侧栏移到主显示器」可立即移动。鼠标按住卡片向左拖，或用触控板向左滑，露出「删除」后点击即可删除。
 
-## 运行
+## 安装
 
-用 Xcode 16 或更高版本打开 `EdgeNote.xcodeproj`。系统最低要求为 macOS 14。
+从 [GitHub Releases](https://github.com/kokopub/EdgeNote/releases) 下载 `.dmg`，打开磁盘映像后把 `EdgeNote.app` 拖到「应用程序」。需要 macOS 14 或更新版本。
+
+## 从源码运行
+
+用 Xcode 16 或更高版本打开 `EdgeNote.xcodeproj`。
 
 ```sh
 xcodebuild -scheme EdgeNote -destination 'platform=macOS,arch=arm64' -derivedDataPath DerivedData build
